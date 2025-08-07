@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>加入 LINE 好友</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 頁首 -->
+  <header class="header">
+    <span class="header-title">LINE</span>
+  </header>
+  <hr class="divider">
+
+  <!-- 主要內容 -->
+  <main class="container">
+    <!-- 換成你的官方行動條碼 QR Code 圖片 URL -->
+    <img
+      id="qrImg"
+      class="qr-code"
+      src="https://qr-official.line.me/gs/M_787xqhvw_GW.png?oat_content=qr"
+      alt="LINE 行動條碼"
+    />
+
+    <!-- 點擊後透過深度連結啟動 LINE，再 fallback 到 HTTPS -->
+    <button id="joinBtn" class="btn join-btn">
+      無須掃碼點擊加入好友
+    </button>
+
+    <h2 class="subtitle">透過行動條碼加入 LINE 好友</h2>
+    <p class="instructions">
+      請在 LINE 應用程式上開啟「好友」分頁，點選畫面右上方用來加入好友的圖示，<br>
+      接著點選「行動條碼」，然後掃描此行動條碼。
+    </p>
+  </main>
+
+  <!-- 確保延遲執行，等 DOM 都載入完才跑 script -->
+  <script defer src="script.js"></script>
+</body>
+</html>
+<!-- partial -->
+  <script  src="./script.js"></script>
+
+</body>
+</html>

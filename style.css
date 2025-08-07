@@ -1,0 +1,70 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Microsoft JhengHei", sans-serif;
+  background-color: #fff;
+  color: #333;
+  text-align: center;
+}
+
+/* Header */
+.header {
+  padding: 16px 0;
+}
+.header-title {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+/* Divider */
+.divider {
+  border: none;
+  border-top: 1px solid #000;
+  margin: 0;
+}
+
+/* Container */
+.container {
+  padding: 20px;
+}
+
+/* QR Code 圖片 */
+.qr-code {
+  max-width: 80%;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+/* 主要按鈕 */
+.btn {
+  background-color: #00C300;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 12px 0;
+  font-size: 16px;
+  cursor: pointer;
+  width: 100%;
+  max-width: 300px;
+  margin: 0 auto 20px;
+  display: block;
+}
+
+/* 次標題 */
+.subtitle {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+/* 說明文字 */
+.instructions {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.5;
+}
